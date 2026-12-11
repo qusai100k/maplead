@@ -28,7 +28,7 @@ def _mock_response(status_code: int, json_data: dict) -> MagicMock:
 class TestGooglePlacesClient(unittest.TestCase):
     def setUp(self) -> None:
         self.config = AppConfig(
-            google_places_api_key="AIzaSyTestKeyForUnitTestsOnly1234567890",
+            google_places_api_key="add your api key",
             force_mock_mode=False,
             max_retries=2,
             retry_backoff_seconds=0.01,

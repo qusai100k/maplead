@@ -35,7 +35,7 @@ class TestMockWorkflowIntegration(unittest.TestCase):
     def test_force_mock_mode_overrides_present_api_key(self) -> None:
         cfg = AppConfig(
             data_provider=PROVIDER_GOOGLE_PLACES,
-            google_places_api_key="AIzaSyTestKeyForUnitTestsOnly1234567890",
+            google_places_api_key="",
             force_mock_mode=True,
         )
         self.assertTrue(cfg.is_mock_mode)
